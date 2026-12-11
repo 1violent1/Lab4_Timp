@@ -1,0 +1,69 @@
+\begin{theindex}
+
+  \item {alphaNum}
+    \subitem {modAlphaCipher}, \hyperpage{11}
+
+  \indexspace
+
+  \item {cipher\_error}, \hyperpage{7}
+  \item {CIPHER\_ERROR\_DEFINED}
+    \subitem {modAlphaCipher.h}, \hyperpage{15}
+  \item {convert}
+    \subitem {modAlphaCipher}, \hyperpage{9}
+
+  \indexspace
+
+  \item {decrypt}
+    \subitem {modAlphaCipher}, \hyperpage{9}
+
+  \indexspace
+
+  \item {encrypt}
+    \subitem {modAlphaCipher}, \hyperpage{10}
+
+  \indexspace
+
+  \item {getValidCipherText}
+    \subitem {modAlphaCipher}, \hyperpage{10}
+  \item {getValidKey}
+    \subitem {modAlphaCipher}, \hyperpage{10}
+  \item {getValidOpenText}
+    \subitem {modAlphaCipher}, \hyperpage{11}
+
+  \indexspace
+
+  \item {key}
+    \subitem {modAlphaCipher}, \hyperpage{11}
+
+  \indexspace
+
+  \item {main}
+    \subitem {main.cpp}, \hyperpage{13}
+  \item {main.cpp}
+    \subitem {main}, \hyperpage{13}
+  \item {modAlphaCipher}, \hyperpage{7}
+    \subitem {alphaNum}, \hyperpage{11}
+    \subitem {convert}, \hyperpage{9}
+    \subitem {decrypt}, \hyperpage{9}
+    \subitem {encrypt}, \hyperpage{10}
+    \subitem {getValidCipherText}, \hyperpage{10}
+    \subitem {getValidKey}, \hyperpage{10}
+    \subitem {getValidOpenText}, \hyperpage{11}
+    \subitem {key}, \hyperpage{11}
+    \subitem {modAlphaCipher}, \hyperpage{8}
+    \subitem {numAlpha}, \hyperpage{12}
+  \item {modAlphaCipher.h}
+    \subitem {CIPHER\_ERROR\_DEFINED}, \hyperpage{15}
+
+  \indexspace
+
+  \item {numAlpha}
+    \subitem {modAlphaCipher}, \hyperpage{12}
+
+  \indexspace
+
+  \item {src/main.cpp}, \hyperpage{13}
+  \item {src/modAlphaCipher.cpp}, \hyperpage{13}
+  \item {src/modAlphaCipher.h}, \hyperpage{14, 15}
+
+\end{theindex}

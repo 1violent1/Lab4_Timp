@@ -1,0 +1,58 @@
+\begin{theindex}
+
+  \item {cipher\_error}, \hyperpage{7}
+    \subitem {cipher\_error}, \hyperpage{7, 8}
+  \item {CIPHER\_ERROR\_DEFINED}
+    \subitem {TableCipher.h}, \hyperpage{16}
+
+  \indexspace
+
+  \item {decrypt}
+    \subitem {TableCipher}, \hyperpage{9}
+
+  \indexspace
+
+  \item {encrypt}
+    \subitem {TableCipher}, \hyperpage{11}
+
+  \indexspace
+
+  \item {getValidCipherText}
+    \subitem {TableCipher}, \hyperpage{11}
+  \item {getValidKey}
+    \subitem {TableCipher}, \hyperpage{12}
+  \item {getValidOpenText}
+    \subitem {TableCipher}, \hyperpage{12}
+
+  \indexspace
+
+  \item {key}
+    \subitem {TableCipher}, \hyperpage{13}
+
+  \indexspace
+
+  \item {main}
+    \subitem {main.cpp}, \hyperpage{15}
+  \item {main.cpp}
+    \subitem {main}, \hyperpage{15}
+
+  \indexspace
+
+  \item {src/main.cpp}, \hyperpage{15}
+  \item {src/TableCipher.cpp}, \hyperpage{15}
+  \item {src/TableCipher.h}, \hyperpage{16, 17}
+
+  \indexspace
+
+  \item {TableCipher}, \hyperpage{8}
+    \subitem {decrypt}, \hyperpage{9}
+    \subitem {encrypt}, \hyperpage{11}
+    \subitem {getValidCipherText}, \hyperpage{11}
+    \subitem {getValidKey}, \hyperpage{12}
+    \subitem {getValidOpenText}, \hyperpage{12}
+    \subitem {key}, \hyperpage{13}
+    \subitem {TableCipher}, \hyperpage{9}
+  \item {TableCipher.h}
+    \subitem {CIPHER\_ERROR\_DEFINED}, \hyperpage{16}
+
+\end{theindex}

@@ -1,0 +1,214 @@
+\doxysection{Класс Table\+Cipher}
+\hypertarget{classTableCipher}{}\label{classTableCipher}\index{TableCipher@{TableCipher}}
+
+
+Шифрование табличной маршрутной перестановкой  
+
+
+
+
+{\ttfamily \#include $<$Table\+Cipher.\+h$>$}
+
+\doxysubsubsection*{Открытые члены}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classTableCipher_a0e44b17b083f7ebfc610079f543dbbd8}{Table\+Cipher}} ()=delete
+\begin{DoxyCompactList}\small\item\em конструктор без параметров запрещён \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classTableCipher_a040d10a80b3cc657dd5861745e6913f4}{Table\+Cipher}} (int \mbox{\hyperlink{classTableCipher_aaba8d844f9bb60de90c823fdbf21bb4b}{key}})
+\begin{DoxyCompactList}\small\item\em Конструктор для установки ключа \end{DoxyCompactList}\item 
+std\+::wstring \mbox{\hyperlink{classTableCipher_a53d34df7efc5adca17fc99a51f647911}{encrypt}} (const std\+::wstring \&text)
+\begin{DoxyCompactList}\small\item\em Зашифровывание \end{DoxyCompactList}\item 
+std\+::wstring \mbox{\hyperlink{classTableCipher_af2ebc9f07ea6148312fa41fb387582f0}{decrypt}} (const std\+::wstring \&encrypted\+\_\+text)
+\begin{DoxyCompactList}\small\item\em Расшифровывание \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Закрытые члены}
+\begin{DoxyCompactItemize}
+\item 
+int \mbox{\hyperlink{classTableCipher_af6a16567992f96af62b81a9aa611c748}{get\+Valid\+Key}} (int \mbox{\hyperlink{classTableCipher_aaba8d844f9bb60de90c823fdbf21bb4b}{key}})
+\begin{DoxyCompactList}\small\item\em Валидация ключа \end{DoxyCompactList}\item 
+std\+::wstring \mbox{\hyperlink{classTableCipher_a17f6b4c917a3b6524cd7439de10d82db}{get\+Valid\+Open\+Text}} (const std\+::wstring \&s)
+\begin{DoxyCompactList}\small\item\em Валидация открытого текста \end{DoxyCompactList}\item 
+std\+::wstring \mbox{\hyperlink{classTableCipher_a25cbe0b0ff35b469be951ab1bd627a01}{get\+Valid\+Cipher\+Text}} (const std\+::wstring \&s)
+\begin{DoxyCompactList}\small\item\em Валидация зашифрованного текста \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Закрытые данные}
+\begin{DoxyCompactItemize}
+\item 
+int \mbox{\hyperlink{classTableCipher_aaba8d844f9bb60de90c823fdbf21bb4b}{key}}
+\begin{DoxyCompactList}\small\item\em ключ — количество столбцов таблицы \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Подробное описание}
+Шифрование табличной маршрутной перестановкой 
+
+Ключ — количество столбцов таблицы, устанавливается в конструкторе. Маршрут записи\+: по горизонтали слева направо, сверху вниз. Маршрут считывания\+: сверху вниз, справа налево. Если длина текста не кратна ключу, пустые ячейки таблицы заполняются пробелами. Для зашифровывания и расшифровывания предназначены методы encrypt и decrypt. \begin{DoxyWarning}{Предупреждения}
+Реализация только для строк типа std\+::wstring 
+\end{DoxyWarning}
+
+
+\doxysubsection{Конструктор(ы)}
+\Hypertarget{classTableCipher_a0e44b17b083f7ebfc610079f543dbbd8}\label{classTableCipher_a0e44b17b083f7ebfc610079f543dbbd8} 
+\index{TableCipher@{TableCipher}!TableCipher@{TableCipher}}
+\index{TableCipher@{TableCipher}!TableCipher@{TableCipher}}
+\doxysubsubsection{\texorpdfstring{TableCipher()}{TableCipher()}\hspace{0.1cm}{\footnotesize\ttfamily [1/2]}}
+{\footnotesize\ttfamily Table\+Cipher\+::\+Table\+Cipher (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [delete]}}
+
+
+
+конструктор без параметров запрещён 
+
+\Hypertarget{classTableCipher_a040d10a80b3cc657dd5861745e6913f4}\label{classTableCipher_a040d10a80b3cc657dd5861745e6913f4} 
+\index{TableCipher@{TableCipher}!TableCipher@{TableCipher}}
+\index{TableCipher@{TableCipher}!TableCipher@{TableCipher}}
+\doxysubsubsection{\texorpdfstring{TableCipher()}{TableCipher()}\hspace{0.1cm}{\footnotesize\ttfamily [2/2]}}
+{\footnotesize\ttfamily Table\+Cipher\+::\+Table\+Cipher (\begin{DoxyParamCaption}\item[{int}]{key }\end{DoxyParamCaption})}
+
+
+
+Конструктор для установки ключа 
+
+
+\begin{DoxyParams}[1]{Аргументы}
+\mbox{\texttt{ in}}  & {\em key} & Количество столбцов таблицы. Должно быть больше единицы. \\
+\hline
+\end{DoxyParams}
+
+\begin{DoxyExceptions}{Исключения}
+{\em \doxylink{classcipher__error}{cipher\+\_\+error},если} & ключ меньше или равен единице \\
+\hline
+\end{DoxyExceptions}
+
+
+\doxysubsection{Методы}
+\Hypertarget{classTableCipher_af2ebc9f07ea6148312fa41fb387582f0}\label{classTableCipher_af2ebc9f07ea6148312fa41fb387582f0} 
+\index{TableCipher@{TableCipher}!decrypt@{decrypt}}
+\index{decrypt@{decrypt}!TableCipher@{TableCipher}}
+\doxysubsubsection{\texorpdfstring{decrypt()}{decrypt()}}
+{\footnotesize\ttfamily std\+::wstring Table\+Cipher\+::decrypt (\begin{DoxyParamCaption}\item[{const std\+::wstring \&}]{encrypted\+\_\+text }\end{DoxyParamCaption})}
+
+
+
+Расшифровывание 
+
+
+\begin{DoxyParams}[1]{Аргументы}
+\mbox{\texttt{ in}}  & {\em encrypted\+\_\+text} & Зашифрованный текст. Не должен быть пустым, его длина должна быть кратна ключу. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Возвращает}
+Расшифрованная строка (если при зашифровывании таблица была дополнена, в конце строки остаются пробелы) 
+\end{DoxyReturn}
+
+\begin{DoxyExceptions}{Исключения}
+{\em \doxylink{classcipher__error}{cipher\+\_\+error},если} & текст не прошёл проверку \\
+\hline
+\end{DoxyExceptions}
+\Hypertarget{classTableCipher_a53d34df7efc5adca17fc99a51f647911}\label{classTableCipher_a53d34df7efc5adca17fc99a51f647911} 
+\index{TableCipher@{TableCipher}!encrypt@{encrypt}}
+\index{encrypt@{encrypt}!TableCipher@{TableCipher}}
+\doxysubsubsection{\texorpdfstring{encrypt()}{encrypt()}}
+{\footnotesize\ttfamily std\+::wstring Table\+Cipher\+::encrypt (\begin{DoxyParamCaption}\item[{const std\+::wstring \&}]{text }\end{DoxyParamCaption})}
+
+
+
+Зашифровывание 
+
+
+\begin{DoxyParams}[1]{Аргументы}
+\mbox{\texttt{ in}}  & {\em text} & Открытый текст. Не должен быть пустым и не должен состоять только из пробелов; его длина не меньше ключа. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Возвращает}
+Зашифрованная строка 
+\end{DoxyReturn}
+
+\begin{DoxyExceptions}{Исключения}
+{\em \doxylink{classcipher__error}{cipher\+\_\+error},если} & текст не прошёл проверку \\
+\hline
+\end{DoxyExceptions}
+\Hypertarget{classTableCipher_a25cbe0b0ff35b469be951ab1bd627a01}\label{classTableCipher_a25cbe0b0ff35b469be951ab1bd627a01} 
+\index{TableCipher@{TableCipher}!getValidCipherText@{getValidCipherText}}
+\index{getValidCipherText@{getValidCipherText}!TableCipher@{TableCipher}}
+\doxysubsubsection{\texorpdfstring{getValidCipherText()}{getValidCipherText()}}
+{\footnotesize\ttfamily std\+::wstring Table\+Cipher\+::get\+Valid\+Cipher\+Text (\begin{DoxyParamCaption}\item[{const std\+::wstring \&}]{s }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [private]}}
+
+
+
+Валидация зашифрованного текста 
+
+
+\begin{DoxyParams}[1]{Аргументы}
+\mbox{\texttt{ in}}  & {\em s} & Зашифрованный текст \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Возвращает}
+Тот же текст без изменений 
+\end{DoxyReturn}
+
+\begin{DoxyExceptions}{Исключения}
+{\em \doxylink{classcipher__error}{cipher\+\_\+error},если} & текст пустой или его длина не кратна ключу \\
+\hline
+\end{DoxyExceptions}
+\Hypertarget{classTableCipher_af6a16567992f96af62b81a9aa611c748}\label{classTableCipher_af6a16567992f96af62b81a9aa611c748} 
+\index{TableCipher@{TableCipher}!getValidKey@{getValidKey}}
+\index{getValidKey@{getValidKey}!TableCipher@{TableCipher}}
+\doxysubsubsection{\texorpdfstring{getValidKey()}{getValidKey()}}
+{\footnotesize\ttfamily int Table\+Cipher\+::get\+Valid\+Key (\begin{DoxyParamCaption}\item[{int}]{key }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [private]}}
+
+
+
+Валидация ключа 
+
+
+\begin{DoxyParams}[1]{Аргументы}
+\mbox{\texttt{ in}}  & {\em key} & Количество столбцов таблицы \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Возвращает}
+Тот же ключ без изменений 
+\end{DoxyReturn}
+
+\begin{DoxyExceptions}{Исключения}
+{\em \doxylink{classcipher__error}{cipher\+\_\+error},если} & ключ меньше или равен нулю либо равен единице \\
+\hline
+\end{DoxyExceptions}
+\Hypertarget{classTableCipher_a17f6b4c917a3b6524cd7439de10d82db}\label{classTableCipher_a17f6b4c917a3b6524cd7439de10d82db} 
+\index{TableCipher@{TableCipher}!getValidOpenText@{getValidOpenText}}
+\index{getValidOpenText@{getValidOpenText}!TableCipher@{TableCipher}}
+\doxysubsubsection{\texorpdfstring{getValidOpenText()}{getValidOpenText()}}
+{\footnotesize\ttfamily std\+::wstring Table\+Cipher\+::get\+Valid\+Open\+Text (\begin{DoxyParamCaption}\item[{const std\+::wstring \&}]{s }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [private]}}
+
+
+
+Валидация открытого текста 
+
+
+\begin{DoxyParams}[1]{Аргументы}
+\mbox{\texttt{ in}}  & {\em s} & Открытый текст \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Возвращает}
+Тот же текст без изменений 
+\end{DoxyReturn}
+
+\begin{DoxyExceptions}{Исключения}
+{\em \doxylink{classcipher__error}{cipher\+\_\+error},если} & текст пустой, состоит только из пробелов и табуляций или ключ больше длины текста \\
+\hline
+\end{DoxyExceptions}
+
+
+\doxysubsection{Данные класса}
+\Hypertarget{classTableCipher_aaba8d844f9bb60de90c823fdbf21bb4b}\label{classTableCipher_aaba8d844f9bb60de90c823fdbf21bb4b} 
+\index{TableCipher@{TableCipher}!key@{key}}
+\index{key@{key}!TableCipher@{TableCipher}}
+\doxysubsubsection{\texorpdfstring{key}{key}}
+{\footnotesize\ttfamily int Table\+Cipher\+::key\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+ключ — количество столбцов таблицы 
+
+
+
+Объявления и описания членов классов находятся в файлах\+:\begin{DoxyCompactItemize}
+\item 
+src/\mbox{\hyperlink{TableCipher_8h}{Table\+Cipher.\+h}}\item 
+src/\mbox{\hyperlink{TableCipher_8cpp}{Table\+Cipher.\+cpp}}\end{DoxyCompactItemize}
